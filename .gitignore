@@ -1,0 +1,39 @@
+# Environment Variables & Secrets
+.env
+.env.*
+!.env.example
+
+# Python Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python Bytecode & Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local Vector Database & Storage
+qdrant_local/
+qdrant_storage/
+*.sqlite
+*.db
+
+# Large Raw PDF Files (avoid committing large binary files to Git)
+raw_data/*.pdf
+data/*.pdf
+
+# IDE & Editor Settings
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Temporary Diagnostic Files
+test_models.py
